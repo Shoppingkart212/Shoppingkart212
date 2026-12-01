@@ -1,18 +1,17 @@
 ## Hi there 👋
 
 I am Hinjooo, a Computer Science graduate in The Philippines
-
 I'm building my knowledge and practical experience in Information Technology through hands-on projects, self-study, and homelab experimentation.
 
 ## Tools
-Github
-Command line
-Virtualization (Learning)
+-Github
+-Command line
+-Virtualization (Learning)
 
 ## About me
-🐈 I like cats
-📺 Into Anime and TV series — Jojo's Bizarre Adventure is my favorite anime & Breaking bad is my favorite series
-🧋 I like Milk tea
+-🐈 I like cats
+-📺 Into Anime and TV series — Jojo's Bizarre Adventure is my favorite anime & Breaking bad is my favorite series
+-🧋 I like Milk tea
 
 
 <!--
