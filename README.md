@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Hinjooo, a Computer Science graduate in The Philippines
+I am Hinjooo, a Computer Science graduate in The Philippines.
 I'm building my knowledge and practical experience in Information Technology through hands-on projects, self-study, and homelab experimentation.
 
 ## Tools
